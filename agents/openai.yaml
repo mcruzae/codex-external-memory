@@ -1,0 +1,4 @@
+interface:
+  display_name: "External Memory"
+  short_description: "Scaffold and maintain AGENTS/PLAN/PROGRESS/VERIFY repo memory."
+  default_prompt: "Use external-memory to check this repo's agent memory files for staleness, drift, and missing verification details."
